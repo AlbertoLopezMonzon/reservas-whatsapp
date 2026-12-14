@@ -1,6 +1,6 @@
 # Reservas WhatsApp — Estudio Alba
 
-![Portada del proyecto](assets/portada.png)
+![Portada del proyecto](assets/portada.svg)
 
 Prototipo web de reservas para **Estudio Alba**, un negocio ficticio que trabaja con cita previa. El objetivo es mostrar cómo una página sencilla puede ayudar a solicitar una cita y resolver dudas frecuentes fuera del horario comercial.
 

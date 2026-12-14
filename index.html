@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Demo ficticia de reservas online y atención por WhatsApp para negocios con agenda.">
+  <title>Estudio Alba — Demo de reservas</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#reservar">Saltar al formulario</a>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">Estudio <span>Alba</span></div>
+      <span class="pill">Demo con datos ficticios</span>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Reservas sin fricción</p>
+          <h1 id="sector-title">Tu momento de cuidado, sin esperas al teléfono</h1>
+          <p class="lead" id="sector-description"></p>
+          <div class="actions">
+            <a class="btn btn-primary" href="#reservar">Solicitar cita</a>
+            <a class="btn btn-secondary" href="panel.html">Ver panel local</a>
+          </div>
+          <p class="muted">Prototipo educativo: no envía mensajes ni guarda datos en un servidor.</p>
+        </div>
+
+        <aside class="phone" aria-label="Chat simulado">
+          <div class="phone-head"><strong>Estudio Alba</strong><br><small>Chat de demostración</small></div>
+          <div id="chat-log" aria-live="polite"></div>
+          <div class="quick">
+            <button type="button" data-reply="reserva">Quiero reservar</button>
+            <button type="button" data-reply="precios">Ver precios</button>
+            <button type="button" data-reply="ubicacion">Ubicación</button>
+            <button type="button" data-reply="persona">Hablar con una persona</button>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section" aria-labelledby="servicios-title">
+        <p class="eyebrow">Un mismo flujo, varios sectores</p>
+        <h2 id="servicios-title">Servicios de ejemplo</h2>
+        <div class="sector-tabs" aria-label="Elegir sector">
+          <button type="button" data-sector="estetica" aria-pressed="true">Estética</button>
+          <button type="button" data-sector="fisioterapia" aria-pressed="false">Fisioterapia</button>
+          <button type="button" data-sector="peluqueria" aria-pressed="false">Peluquería</button>
+        </div>
+        <div class="grid" id="services"></div>
+      </section>
+
+      <section class="section booking" id="reservar">
+        <div>
+          <p class="eyebrow">Solicitud de cita</p>
+          <h2>Cuéntanos cuándo te viene bien</h2>
+          <p class="muted">Pedimos solo los datos necesarios para gestionar la solicitud. No introduzcas información de salud.</p>
+          <div class="notice"><strong>Demo local:</strong> la reserva se guarda únicamente en tu navegador.</div>
+        </div>
+        <div class="card">
+          <form id="booking-form">
+            <label>Nombre<input name="name" autocomplete="name" required placeholder="Tu nombre"></label>
+            <label>Teléfono<input name="phone" autocomplete="tel" inputmode="tel" required placeholder="Tu teléfono"></label>
+            <label class="full">Servicio<select name="service" id="service" required></select></label>
+            <label>Fecha<input type="date" name="date" id="date" required></label>
+            <label>Hora<select name="time" required><option value="">Elige una hora</option><option>10:00</option><option>11:30</option><option>16:00</option><option>17:30</option><option>19:00</option></select></label>
+            <button class="btn btn-primary full" type="submit">Enviar solicitud de demo</button>
+            <p class="success full" id="success" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>Estudio Alba es un negocio ficticio. Proyecto de portfolio de Alberto.</footer>
+  </div>
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

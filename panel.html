@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panel local — Estudio Alba</title>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar"><div class="brand">Estudio <span>Alba</span></div><a href="index.html">Volver a la demo</a></header>
+    <main class="section">
+      <p class="eyebrow">Panel de demostración</p>
+      <h1>Reservas guardadas en este navegador</h1>
+      <p class="lead">Este panel lee únicamente los datos locales creados desde el formulario de la demo.</p>
+      <div class="stats">
+        <div class="card stat"><strong id="total">0</strong><span class="muted">Solicitudes</span></div>
+        <div class="card stat"><strong id="sectors">0</strong><span class="muted">Sectores usados</span></div>
+        <div class="card stat"><strong>Local</strong><span class="muted">Sin servidor</span></div>
+      </div>
+      <div style="overflow:auto"><table>
+        <thead><tr><th>Nombre</th><th>Sector</th><th>Servicio</th><th>Fecha</th><th>Hora</th><th>Estado</th></tr></thead>
+        <tbody id="rows"></tbody>
+      </table></div>
+      <p id="empty" class="notice">Todavía no hay reservas. Crea una desde la página principal.</p>
+      <button class="btn btn-secondary" id="clear" type="button">Borrar datos de la demo</button>
+    </main>
+  </div>
+  <script>
+    const key = "estudio-alba-demo-reservas";
+    const bookings = JSON.parse(localStorage.getItem(key) || "[]");
+    document.querySelector("#total").textContent = bookings.length;
+    document.querySelector("#sectors").textContent = new Set(bookings.map(b => b.sector)).size;
+    document.querySelector("#empty").style.display = bookings.length ? "none" : "block";
+    const escapeHtml = (value) => String(value).replace(/[&<>"']/g, (char) => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+    }[char]));
+    document.querySelector("#rows").innerHTML = bookings.map(b =>
+      `<tr><td>${escapeHtml(b.name)}</td><td>${escapeHtml(b.sector)}</td><td>${escapeHtml(b.service)}</td><td>${escapeHtml(b.date)}</td><td>${escapeHtml(b.time)}</td><td>${escapeHtml(b.status)}</td></tr>`).join("");
+    document.querySelector("#clear").addEventListener("click", () => { localStorage.removeItem(key); location.reload(); });
+  </script>
+</body>
+</html>

@@ -12,6 +12,14 @@ Abre [`index.html`](index.html) en el navegador. No necesita instalación ni con
 
 Para ver el panel con las reservas creadas durante la sesión, abre [`panel.html`](panel.html). Los datos se guardan únicamente en el `localStorage` de tu navegador y puedes borrarlos desde el propio panel.
 
+## Kit Reservas WhatsApp (próximamente)
+
+Landing de validación del kit de plantillas, aún sin venta: [`kit.html`](kit.html) · [ver en vivo](https://albertolopezmonzon.github.io/reservas-whatsapp/kit.html)
+
+Mini-guía gratuita con checklist y 5 mensajes esenciales: [`guia.html`](guia.html) · [leer en vivo](https://albertolopezmonzon.github.io/reservas-whatsapp/guia.html)
+
+Calculadora gratuita relacionada: [calculadora de citas perdidas](https://albertolopezmonzon.github.io/calculadora-citas-perdidas/)
+
 ## Funcionalidades
 
 - Página responsive para móvil y escritorio.
@@ -39,11 +47,13 @@ No se usan dependencias externas, claves API ni servicios de terceros.
 reservas-whatsapp/
 ├── index.html          # Página principal y formulario
 ├── panel.html          # Panel local de reservas
+├── kit.html            # Landing del kit (próximamente, sin venta)
+├── guia.html           # Mini-guía gratuita
 ├── assets/
 │   ├── app.js          # Lógica de la demo
 │   ├── data.js         # Datos ficticios por sector
 │   ├── styles.css      # Estilos responsive
-│   └── portada.png     # Imagen de presentación
+│   └── portada.svg     # Imagen de presentación
 ├── docs/
 │   ├── flujo-de-cita.md
 │   └── privacidad.md

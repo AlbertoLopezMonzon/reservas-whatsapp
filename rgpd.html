@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Autoevaluación orientativa de RGPD para reservas de citas por WhatsApp: 10 afirmaciones sí/no y acciones pendientes. Sin registro y sin guardar respuestas.">
+  <title>Autoevaluación RGPD para reservas de citas — orientativa</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .preguntas{display:grid;gap:1rem;margin:1.5rem 0}
+    .pregunta{border:1px solid var(--line)}
+    .pregunta legend{padding:0 .4rem}
+    .pregunta p{margin:.4rem 0 .8rem}
+    .opciones{display:flex;gap:1.2rem;flex-wrap:wrap}
+    .opciones label{font-weight:650;cursor:pointer}
+    .opciones input{width:auto;margin-right:.35rem}
+    #resultado ul{padding-left:1.2rem}
+  </style>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">Kit <span>Reservas</span></div>
+      <span class="pill">Autoevaluación gratuita · sin registro</span>
+    </header>
+
+    <main id="contenido">
+      <section class="section">
+        <p class="eyebrow">Privacidad al reservar</p>
+        <h1>¿Cómo llevas el RGPD en tus reservas?</h1>
+        <p class="lead">Diez afirmaciones sobre los datos que recoges al reservar citas. Marca sí, no o no lo sé y obtén una puntuación orientativa con las acciones que te quedarían pendientes.</p>
+        <div class="notice" role="note">
+          <p><strong>Aviso:</strong> esta autoevaluación es solo orientativa y <strong>no es asesoramiento legal</strong>. No sustituye el criterio de un profesional de protección de datos ni de tu asesoría. Tus respuestas se calculan en tu navegador: no se guardan, no se envían y no te pedimos ningún dato personal.</p>
+        </div>
+
+        <form id="autoevaluacion" class="preguntas" novalidate>
+        <fieldset class="card pregunta">
+          <legend><strong>1. Mínimo de datos</strong></legend>
+          <p>Pedimos solo los datos imprescindibles para reservar (nombre, contacto, servicio y hora), nada más.</p>
+          <div class="opciones" role="radiogroup" aria-label="Mínimo de datos">
+            <label><input type="radio" name="q0" value="si"> Sí</label>
+            <label><input type="radio" name="q0" value="no"> No</label>
+            <label><input type="radio" name="q0" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>2. Salud fuera del chat</strong></legend>
+          <p>No pedimos síntomas, diagnósticos ni datos de salud por WhatsApp.</p>
+          <div class="opciones" role="radiogroup" aria-label="Salud fuera del chat">
+            <label><input type="radio" name="q1" value="si"> Sí</label>
+            <label><input type="radio" name="q1" value="no"> No</label>
+            <label><input type="radio" name="q1" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>3. Información de privacidad</strong></legend>
+          <p>Antes de reservar, la persona puede leer quién trata sus datos y para qué.</p>
+          <div class="opciones" role="radiogroup" aria-label="Información de privacidad">
+            <label><input type="radio" name="q2" value="si"> Sí</label>
+            <label><input type="radio" name="q2" value="no"> No</label>
+            <label><input type="radio" name="q2" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>4. Consentimiento de recordatorios</strong></legend>
+          <p>Los recordatorios se envían solo con un consentimiento claro, y guardamos constancia de él.</p>
+          <div class="opciones" role="radiogroup" aria-label="Consentimiento de recordatorios">
+            <label><input type="radio" name="q3" value="si"> Sí</label>
+            <label><input type="radio" name="q3" value="no"> No</label>
+            <label><input type="radio" name="q3" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>5. Opt-out</strong></legend>
+          <p>Cualquiera puede dejar de recibir recordatorios de forma sencilla, y lo respetamos al momento.</p>
+          <div class="opciones" role="radiogroup" aria-label="Opt-out">
+            <label><input type="radio" name="q4" value="si"> Sí</label>
+            <label><input type="radio" name="q4" value="no"> No</label>
+            <label><input type="radio" name="q4" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>6. Acceso limitado</strong></legend>
+          <p>Solo el personal que lo necesita puede ver la agenda y las conversaciones, con cuentas individuales.</p>
+          <div class="opciones" role="radiogroup" aria-label="Acceso limitado">
+            <label><input type="radio" name="q5" value="si"> Sí</label>
+            <label><input type="radio" name="q5" value="no"> No</label>
+            <label><input type="radio" name="q5" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>7. Encargados y proveedores</strong></legend>
+          <p>Tenemos revisados los proveedores que tratan datos de citas (agenda, WhatsApp oficial, correo) y su contrato de encargado.</p>
+          <div class="opciones" role="radiogroup" aria-label="Encargados y proveedores">
+            <label><input type="radio" name="q6" value="si"> Sí</label>
+            <label><input type="radio" name="q6" value="no"> No</label>
+            <label><input type="radio" name="q6" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>8. Conservación</strong></legend>
+          <p>Sabemos cuánto tiempo conservamos los datos de citas y borramos lo que ya no hace falta.</p>
+          <div class="opciones" role="radiogroup" aria-label="Conservación">
+            <label><input type="radio" name="q7" value="si"> Sí</label>
+            <label><input type="radio" name="q7" value="no"> No</label>
+            <label><input type="radio" name="q7" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>9. Derechos de las personas</strong></legend>
+          <p>Sabemos cómo atender una petición de acceso, rectificación o supresión de datos, y en qué plazo.</p>
+          <div class="opciones" role="radiogroup" aria-label="Derechos de las personas">
+            <label><input type="radio" name="q8" value="si"> Sí</label>
+            <label><input type="radio" name="q8" value="no"> No</label>
+            <label><input type="radio" name="q8" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+        <fieldset class="card pregunta">
+          <legend><strong>10. Copia de seguridad</strong></legend>
+          <p>Hacemos copias de seguridad de la agenda y hemos comprobado que se pueden restaurar.</p>
+          <div class="opciones" role="radiogroup" aria-label="Copia de seguridad">
+            <label><input type="radio" name="q9" value="si"> Sí</label>
+            <label><input type="radio" name="q9" value="no"> No</label>
+            <label><input type="radio" name="q9" value="nose"> No lo sé</label>
+          </div>
+        </fieldset>
+          <div class="actions">
+            <button class="btn btn-primary" type="submit">Calcular mi puntuación</button>
+            <a class="btn btn-secondary" href="guia.html">Leer la mini-guía gratuita</a>
+          </div>
+        </form>
+
+        <section id="resultado" class="card" aria-live="polite" hidden></section>
+
+        <section class="section" aria-labelledby="siguiente">
+          <h2 id="siguiente">¿Quieres el sistema completo?</h2>
+          <p>El Kit Reservas WhatsApp incluye mensajes con datos mínimos, flujo de cita y checklists de WhatsApp oficial y RGPD básico. Aún no está a la venta: apúntate a la lista de espera y te avisaremos cuando salga, sin compromiso.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="https://monzonista3.gumroad.com/l/uvqrng?utm_source=rgpd&amp;utm_medium=landing&amp;utm_campaign=validacion7">Únete a la lista de espera</a>
+            <a class="btn btn-secondary" href="kit.html">Ver el kit (próximamente)</a>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer>Kit Reservas — autoevaluación orientativa, no asesoramiento legal. <a href="blog.html">Artículos sobre citas por WhatsApp</a></footer>
+  </div>
+  <script src="assets/rgpd.js"></script>
+</body>
+</html>

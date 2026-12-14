@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://albertolopezmonzon.github.io/reservas-whatsapp/sitemap.xml

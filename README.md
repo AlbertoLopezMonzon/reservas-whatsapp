@@ -18,6 +18,8 @@ Landing de validación del kit de plantillas, aún sin venta: [`kit.html`](kit.h
 
 Mini-guía gratuita con checklist y 5 mensajes esenciales: [`guia.html`](guia.html) · [leer en vivo](https://albertolopezmonzon.github.io/reservas-whatsapp/guia.html)
 
+Artículos SEO de validación: [`blog.html`](blog.html) · [leer en vivo](https://albertolopezmonzon.github.io/reservas-whatsapp/blog.html) — confirmar citas, fuera de horario y recordatorios (opt-in, ventana de 24 h y plantillas).
+
 Calculadora gratuita relacionada: [calculadora de citas perdidas](https://albertolopezmonzon.github.io/calculadora-citas-perdidas/)
 
 ## Funcionalidades
@@ -49,6 +51,12 @@ reservas-whatsapp/
 ├── panel.html          # Panel local de reservas
 ├── kit.html            # Landing del kit (próximamente, sin venta)
 ├── guia.html           # Mini-guía gratuita
+├── blog.html           # Índice de artículos SEO
+├── confirmar-citas-whatsapp.html
+├── whatsapp-fuera-de-horario.html
+├── recordatorios-cita-whatsapp.html
+├── sitemap.xml
+├── robots.txt
 ├── assets/
 │   ├── app.js          # Lógica de la demo
 │   ├── data.js         # Datos ficticios por sector

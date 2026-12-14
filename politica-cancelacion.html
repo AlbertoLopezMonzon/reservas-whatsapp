@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Generador gratuito de política de cancelación para negocios con cita: texto para web, WhatsApp y confirmación de reserva. Sin registro y sin guardar datos.">
+  <title>Generador de política de cancelación para citas — gratuito</title>
+  <link rel="canonical" href="https://albertolopezmonzon.github.io/reservas-whatsapp/politica-cancelacion.html">
+  <link rel="stylesheet" href="assets/styles.css">
+  <style>
+    .tool{display:grid;grid-template-columns:.9fr 1.1fr;gap:1.5rem;align-items:start}
+    .tool form{grid-template-columns:1fr}
+    .tool textarea{width:100%;margin-top:.35rem;border:1px solid var(--line);border-radius:12px;padding:.8rem;background:#fff;font:inherit;resize:vertical}
+    .salida{white-space:pre-wrap;background:#fbfaf7;border:1px solid var(--line);border-radius:14px;padding:1rem;min-height:12rem}
+    .error{color:#9b2c2c;font-weight:700}
+    .ok{color:var(--brand-dark);font-weight:700}
+    @media(max-width:820px){.tool{grid-template-columns:1fr}}
+  </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"WebApplication","name":"Generador de política de cancelación para citas","url":"https://albertolopezmonzon.github.io/reservas-whatsapp/politica-cancelacion.html","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"description":"Genera un borrador de política de cancelación para negocios con cita. Herramienta orientativa, no asesoramiento legal."}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">Nilo <span>Reservas</span></div>
+      <span class="pill">Herramienta gratuita · sin registro</span>
+    </header>
+
+    <main id="contenido">
+      <section class="section">
+        <p class="eyebrow">Citas sin huecos sorpresa</p>
+        <h1>Genera tu política de cancelación</h1>
+        <p class="lead">Rellena cuatro datos y obtén tres textos listos para revisar: política completa para tu web, versión corta para WhatsApp y frase para la confirmación de reserva.</p>
+
+        <div class="notice" role="note">
+          <p><strong>Aviso importante:</strong> esto genera un <strong>borrador orientativo</strong>, no es asesoramiento legal ni jurídico. Antes de aplicar cargos, retener señales o publicar el texto, revísalo con tu asesoría y comprueba la normativa de consumo que aplique a tu sector. Todo se calcula en tu navegador: no guardamos ni enviamos tus datos.</p>
+        </div>
+
+        <div class="tool">
+          <form id="generador" class="card" novalidate>
+            <label>Nombre del negocio
+              <input id="negocio" name="negocio" type="text" maxlength="80" placeholder="Ej.: Estudio Alba" autocomplete="organization">
+            </label>
+            <label>Horas mínimas de antelación para cancelar o cambiar
+              <input id="horas" name="horas" type="number" min="1" max="168" step="1" value="24" required>
+            </label>
+            <label>Canal para avisar
+              <select id="canal" name="canal">
+                <option value="WhatsApp">WhatsApp</option>
+                <option value="teléfono">teléfono</option>
+                <option value="correo electrónico">correo electrónico</option>
+                <option value="el enlace de tu confirmación">el enlace de tu confirmación</option>
+              </select>
+            </label>
+            <label>Si avisa tarde o no viene
+              <select id="cargoTipo" name="cargoTipo">
+                <option value="sin-cargo">Sin cargo, solo pedimos avisar</option>
+                <option value="porcentaje">Cargo de un porcentaje del servicio</option>
+                <option value="fijo">Cargo de un importe fijo</option>
+                <option value="senal">Se pierde la señal entregada</option>
+              </select>
+            </label>
+            <label id="cargoValorWrap" hidden>Importe o porcentaje
+              <input id="cargoValor" name="cargoValor" type="number" min="0" step="0.01" placeholder="Ej.: 50 o 15">
+            </label>
+            <label>Reprogramación
+              <select id="reprogramar" name="reprogramar">
+                <option value="una">Permitimos un cambio sin coste con antelación suficiente</option>
+                <option value="siempre">Permitimos cambiar siempre que haya hueco</option>
+                <option value="no">No ofrecemos reprogramación, solo nueva reserva</option>
+              </select>
+            </label>
+            <label>Tono
+              <select id="tono" name="tono">
+                <option value="cercano">Cercano</option>
+                <option value="formal">Formal</option>
+              </select>
+            </label>
+            <label>Excepciones o nota propia (opcional)
+              <textarea id="excepciones" name="excepciones" rows="3" maxlength="300" placeholder="Ej.: En caso de urgencia, escríbenos y lo vemos caso a caso."></textarea>
+            </label>
+            <p id="error" class="error" role="alert" hidden></p>
+            <div class="actions">
+              <button class="btn btn-primary" type="submit">Generar textos</button>
+              <button class="btn btn-secondary" type="button" id="ejemplo">Ver ejemplo ficticio</button>
+            </div>
+          </form>
+
+          <section class="card" aria-labelledby="resultado-titulo">
+            <h2 id="resultado-titulo">Tus textos</h2>
+            <p class="muted">Revísalos antes de usarlos. Si dejas el negocio en blanco, verás [NOMBRE DEL NEGOCIO] para sustituirlo.</p>
+            <h3>1. Política completa (web)</h3>
+            <div id="salidaWeb" class="salida" aria-live="polite">Pulsa «Generar textos» para crear tu borrador.</div>
+            <div class="actions">
+              <button class="btn btn-secondary" type="button" data-copy="salidaWeb">Copiar política</button>
+            </div>
+            <h3>2. Versión corta (WhatsApp)</h3>
+            <div id="salidaWhatsapp" class="salida" aria-live="polite">Aquí aparecerá el mensaje corto.</div>
+            <div class="actions">
+              <button class="btn btn-secondary" type="button" data-copy="salidaWhatsapp">Copiar WhatsApp</button>
+            </div>
+            <h3>3. Frase para la confirmación</h3>
+            <div id="salidaConfirmacion" class="salida" aria-live="polite">Aquí aparecerá la frase breve.</div>
+            <div class="actions">
+              <button class="btn btn-secondary" type="button" data-copy="salidaConfirmacion">Copiar frase</button>
+              <button class="btn btn-primary" type="button" id="descargar">Descargar .txt</button>
+            </div>
+            <p id="copiado" class="ok" role="status" hidden></p>
+          </section>
+        </div>
+
+        <section class="section" aria-labelledby="siguiente">
+          <h2 id="siguiente">¿Quieres los mensajes y el flujo completos?</h2>
+          <p>Tenemos productos en preparación para negocios con cita —pack de mensajes por sector, plantilla de agenda y kit completo— y una guía gratuita para empezar. Sin promesas: solo textos y sistemas claros para revisar.</p>
+          <div class="actions">
+            <a class="btn btn-primary" href="productos.html?utm_source=politica-cancelacion&amp;utm_medium=herramienta&amp;utm_campaign=validacion7">Ver productos en preparación</a>
+            <a class="btn btn-secondary" href="https://monzonista3.gumroad.com/l/kifiz?utm_source=politica-cancelacion&amp;utm_medium=herramienta&amp;utm_campaign=lead-magnet">Descargar guía gratuita</a>
+            <a class="btn btn-secondary" href="guia.html">Leer la mini-guía</a>
+          </div>
+        </section>
+      </section>
+    </main>
+
+    <footer>Nilo Reservas — borrador orientativo, no asesoramiento legal. <a href="blog.html">Artículos sobre citas por WhatsApp</a></footer>
+  </div>
+  <script src="assets/politica-cancelacion.js"></script>
+</body>
+</html>
